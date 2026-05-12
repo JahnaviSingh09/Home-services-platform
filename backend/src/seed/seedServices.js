@@ -18,6 +18,22 @@ const seedServices = async () => {
         durationMins: 60,
       },
       {
+        title: "Home Painting",
+        category: "Painting",
+        description: "Interior and exterior wall painting",
+        basePrice: 599,
+        durationMins: 480,
+        isActive: true
+      },
+      {
+        title: "Factory Painting",
+        category: "Painting",
+        description: "Interior and exterior wall painting",
+        basePrice: 599,
+        durationMins: 480,
+        isActive: true
+      },
+      {
         title: "Salon at Home",
         category: "Beauty",
         description: "Home salon services for women.",
